@@ -48,7 +48,7 @@ docs = [
     "dbt-snowflake (==1.10.3)"
 ]
 sqlfluff = [
-    "sqlfluff (==3.5.0)",
+    "sqlfluff (==4.6.1)",
     "sqlfluff-templater-dbt (==3.5.0)",
     "chardet (==5.2.0)"
 ]
