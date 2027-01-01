@@ -17,7 +17,7 @@ dependencies = [
     "dbt-core (==1.10.13)",
     "opentelemetry-api (==1.38.0)",
     "opentelemetry-sdk (==1.38.0)",
-    "opentelemetry-semantic-conventions (==0.59b0)",
+    "opentelemetry-semantic-conventions (==0.67b2)",
     "urllib3 (==2.6.0)"
 ]
 
