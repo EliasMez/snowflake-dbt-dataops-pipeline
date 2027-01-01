@@ -49,7 +49,7 @@ docs = [
 ]
 sqlfluff = [
     "sqlfluff (==3.5.0)",
-    "sqlfluff-templater-dbt (==3.5.0)",
+    "sqlfluff-templater-dbt (==4.6.1)",
     "chardet (==5.2.0)"
 ]
 release = [
